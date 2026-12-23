@@ -627,6 +627,205 @@
      ]
     }
    ]
+  },
+  {
+   "id": "audio-import-audit",
+   "slug": "audio-import-audit",
+   "kind": "technical",
+   "status": "published",
+   "clearance": "cleared",
+   "year": "2026",
+   "engine": "Unreal Engine 5",
+   "title": {
+    "en": "Every sound, checked on the way in",
+    "vi": "Mọi âm thanh đều được kiểm tra khi nhập"
+   },
+   "state": {
+    "en": "In production",
+    "vi": "Đang dùng trong sản xuất"
+   },
+   "ai": 1,
+   "tools": "C++, Slate, BS.1770-4 metering",
+   "role": {
+    "en": "Technical sound design, tools",
+    "vi": "Technical sound design, công cụ"
+   },
+   "summary": {
+    "en": "An import, export and audit tool that measures each file, applies the right preset, and keeps a link back to its source.",
+    "vi": "Công cụ nhập, xuất và kiểm tra: đo từng tệp, áp dụng đúng preset và giữ liên kết về tệp nguồn."
+   },
+   "mine": {
+    "en": "I wrote the rules, designed the presets and the interface, and tested it on real project files. The code was written with AI coding agents under my direction.",
+    "vi": "Mình viết bộ quy tắc, thiết kế preset và giao diện, rồi thử trên tệp thật của dự án. Phần code được viết cùng AI coding agent dưới sự chỉ đạo của mình."
+   },
+   "team": {
+    "en": "Loudness targets started from a shared team reference. Teammates reviewed and contributed fixes.",
+    "vi": "Mục tiêu loudness xuất phát từ tài liệu chung của nhóm. Đồng đội đã review và đóng góp sửa lỗi."
+   },
+   "blocks": [
+    {
+     "id": "aia1",
+     "type": "flow",
+     "heading": {
+      "en": "From file to engine",
+      "vi": "Từ tệp đến engine"
+     },
+     "flow": {
+      "en": "WAV file > [Measure] > [27 checks] > [Preset] > Sound asset > [Audit]\nLoudness targets > [Preset]\n[27 checks] > Fix and retry",
+      "vi": ""
+     },
+     "caption": {
+      "en": "Errors stop a file. Warnings let it through, so older material never blocks the team.",
+      "vi": "Lỗi sẽ chặn tệp. Cảnh báo vẫn cho qua, nên tư liệu cũ không làm cả nhóm bị kẹt."
+     }
+    },
+    {
+     "id": "aia2",
+     "type": "text",
+     "heading": {
+      "en": "What it listens for",
+      "vi": "Công cụ kiểm tra gì"
+     },
+     "text": {
+      "en": "Integrated loudness, true peak at 4x oversampling, leading and trailing silence, clipping, DC offset, mono files saved as stereo, and the seam of a loop. Analysis runs off the main thread, so the editor stays usable.",
+      "vi": "Loudness tích hợp, true peak với oversampling 4x, khoảng lặng đầu và cuối, clipping, lệch DC, tệp mono lưu thành stereo và điểm nối của loop. Phân tích chạy ngoài luồng chính nên editor vẫn mượt."
+     }
+    },
+    {
+     "id": "aia3",
+     "type": "text",
+     "heading": {
+      "en": "The rule I held on to",
+      "vi": "Nguyên tắc mình giữ"
+     },
+     "text": {
+      "en": "The tool never rewrites audio. Loudness is corrected with the asset’s volume, only when asked, so the source file stays the single truth.",
+      "vi": "Công cụ không bao giờ ghi đè âm thanh. Loudness được bù bằng volume của asset, chỉ khi được yêu cầu, nên tệp nguồn luôn là chuẩn duy nhất."
+     }
+    },
+    {
+     "id": "aia4",
+     "type": "numbers",
+     "heading": {
+      "en": "Measured",
+      "vi": "Số đo"
+     },
+     "items": [
+      {
+       "value": "3,508",
+       "label": {
+        "en": "existing sounds audited in one pass",
+        "vi": "âm thanh có sẵn được kiểm tra trong một lượt"
+       }
+      },
+      {
+       "value": "27",
+       "label": {
+        "en": "checks on every file that comes in",
+        "vi": "mục kiểm tra cho mỗi tệp nhập vào"
+       }
+      },
+      {
+       "value": "0",
+       "label": {
+        "en": "source files rewritten",
+        "vi": "tệp nguồn bị ghi đè"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mix-structure",
+   "slug": "mix-structure",
+   "kind": "technical",
+   "status": "published",
+   "clearance": "cleared",
+   "year": "2026",
+   "engine": "Unreal Engine 5",
+   "title": {
+    "en": "A mix with one rule",
+    "vi": "Bản mix với một nguyên tắc"
+   },
+   "state": {
+    "en": "In production",
+    "vi": "Đang dùng trong sản xuất"
+   },
+   "tools": "Submixes, control buses, sidechain",
+   "role": {
+    "en": "Technical sound design, mix",
+    "vi": "Technical sound design, mix"
+   },
+   "summary": {
+    "en": "A sound class says what a sound is. A submix says where it gets processed. Keeping those apart is what makes a large mix readable.",
+    "vi": "Sound class cho biết âm thanh là gì. Submix cho biết nó được xử lý ở đâu. Tách bạch hai điều này giúp một bản mix lớn vẫn dễ đọc."
+   },
+   "mine": {
+    "en": "I documented the routing design, organised classes and submixes, and tune ducking and levels.",
+    "vi": "Mình viết tài liệu thiết kế routing, tổ chức class và submix, đồng thời tinh chỉnh ducking và mức âm lượng."
+   },
+   "team": {
+    "en": "The base audio runtime and final limiter were built with others.",
+    "vi": "Audio runtime nền tảng và limiter cuối được xây dựng cùng các thành viên khác."
+   },
+   "blocks": [
+    {
+     "id": "mix1",
+     "type": "flow",
+     "heading": {
+      "en": "Routing",
+      "vi": "Định tuyến"
+     },
+     "flow": {
+      "en": "Dialogue > [Dialogue submix] > Master > Limiter\nImpacts > [Combat submix] > Master\nMusic > [Music submix] > Master\nAmbience > [Ambience submix] > Master",
+      "vi": ""
+     }
+    },
+    {
+     "id": "mix2",
+     "type": "text",
+     "heading": {
+      "en": "What gives way to what",
+      "vi": "Cái gì nhường cho cái gì"
+     },
+     "text": {
+      "en": "Impacts from the environment duck during combat so the player’s own hits stay clear. Dialogue, parries and finishers each have their own sidechain, because each needs a different amount of room.",
+      "vi": "Va chạm từ môi trường được hạ xuống khi chiến đấu để cú đánh của người chơi luôn rõ. Lời thoại, parry và finisher đều có sidechain riêng, vì mỗi loại cần một khoảng trống khác nhau."
+     }
+    },
+    {
+     "id": "mix3",
+     "type": "numbers",
+     "heading": {
+      "en": "Scale",
+      "vi": "Quy mô"
+     },
+     "items": [
+      {
+       "value": "34",
+       "label": {
+        "en": "sound classes",
+        "vi": "sound class"
+       }
+      },
+      {
+       "value": "35",
+       "label": {
+        "en": "submixes",
+        "vi": "submix"
+       }
+      },
+      {
+       "value": "10",
+       "label": {
+        "en": "dedicated sidechain compressors",
+        "vi": "sidechain compressor riêng"
+       }
+      }
+     ]
+    }
+   ]
   }
  ],
  "experience": [
