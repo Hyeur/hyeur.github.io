@@ -259,12 +259,12 @@
     "vi": "Phản hồi hành động nhiều lớp, ưu tiên độ rõ, thời điểm và sự biến hóa."
    },
    "mine": {
-    "en": "",
-    "vi": ""
+    "en": "I edited, layered and implemented combat and movement sound: swings, impacts, parries, dodges, footsteps and clothing. Impacts respond to intensity and strike angle, and footsteps change with the surface.",
+    "vi": "Mình biên tập, xếp lớp và triển khai âm thanh chiến đấu và di chuyển: vung vũ khí, va chạm, parry, né đòn, bước chân và quần áo. Tiếng va chạm thay đổi theo lực và góc đánh, bước chân thay đổi theo bề mặt."
    },
    "team": {
-    "en": "",
-    "vi": ""
+    "en": "Animation, combat design and the base audio runtime were made by others.",
+    "vi": "Animation, thiết kế chiến đấu và hệ thống âm thanh nền tảng do người khác làm."
    },
    "blocks": [
     {
@@ -371,12 +371,12 @@
     "vi": "Bầu không khí, chi tiết không gian và quan hệ trộn âm cho môi trường tương tác."
    },
    "mine": {
-    "en": "",
-    "vi": ""
+    "en": "I built ambience for caves and outdoor areas, arranged it in layered palettes, and set up the volumes that change it from space to space.",
+    "vi": "Mình làm ambience cho hang động và khu vực ngoài trời, sắp xếp thành các palette nhiều lớp và thiết lập các vùng chuyển âm thanh giữa những không gian."
    },
    "team": {
-    "en": "",
-    "vi": ""
+    "en": "Level art and the base audio runtime were made by others.",
+    "vi": "Level art và hệ thống âm thanh nền tảng do người khác làm."
    },
    "blocks": [
     {
@@ -752,6 +752,199 @@
    ]
   },
   {
+   "id": "environment-to-reaper",
+   "slug": "environment-to-reaper",
+   "kind": "technical",
+   "status": "published",
+   "clearance": "cleared",
+   "year": "2026",
+   "engine": "Unreal Engine 5",
+   "title": {
+    "en": "From a level screenshot to a REAPER session",
+    "vi": "Từ ảnh màn chơi đến project REAPER"
+   },
+   "state": {
+    "en": "Proven on one map",
+    "vi": "Đã thử trên một map"
+   },
+   "ai": 1,
+   "tools": "REAPER, Python, browser tools",
+   "role": {
+    "en": "Technical sound design, pipeline",
+    "vi": "Technical sound design, pipeline"
+   },
+   "summary": {
+    "en": "Draw what you should hear on a picture of the level. The pipeline builds the sound brief, the REAPER project and the import.",
+    "vi": "Vẽ những gì cần nghe lên ảnh màn chơi. Pipeline tạo brief âm thanh, project REAPER và bước nhập vào engine."
+   },
+   "mine": {
+    "en": "I designed the workflow and the category catalogue, and tested it on one map. The code was written with AI coding agents under my direction.",
+    "vi": "Mình thiết kế quy trình và danh mục âm thanh, rồi thử trên một map. Phần code được viết cùng AI coding agent dưới sự chỉ đạo của mình."
+   },
+   "team": {
+    "en": "Level images come from the team’s existing level audit.",
+    "vi": "Ảnh màn chơi lấy từ hệ thống level audit có sẵn của nhóm."
+   },
+   "blocks": [
+    {
+     "id": "etr1",
+     "type": "flow",
+     "heading": {
+      "en": "One brief, all the way through",
+      "vi": "Một brief xuyên suốt"
+     },
+     "flow": {
+      "en": "Level images > [Label sounds] > [Sound brief] > [REAPER project] > Design and render > [Import as draft] > Engine\n[Sound catalogue] > [Label sounds]",
+      "vi": ""
+     },
+     "caption": {
+      "en": "Beds, spots and one-shots are drawn on the picture. Each becomes a render region with the right length and number of variations.",
+      "vi": "Bed, spot và one-shot được vẽ trên ảnh. Mỗi mục trở thành một render region đúng độ dài và số biến thể."
+     }
+    },
+    {
+     "id": "etr2",
+     "type": "text",
+     "heading": {
+      "en": "Why it matters",
+      "vi": "Vì sao quan trọng"
+     },
+     "text": {
+      "en": "Levels change after the sound is planned. When a picture no longer matches the one that was labelled, that point is flagged for another look, so missing sound is found before playtest.",
+      "vi": "Màn chơi thay đổi sau khi âm thanh đã lên kế hoạch. Khi ảnh không còn khớp với ảnh đã gắn nhãn, điểm đó được đánh dấu để xem lại, nên âm thanh thiếu được phát hiện trước khi playtest."
+     }
+    },
+    {
+     "id": "etr3",
+     "type": "numbers",
+     "heading": {
+      "en": "Faster to live with",
+      "vi": "Nhanh hơn khi dùng hằng ngày"
+     },
+     "items": [
+      {
+       "value": "617 → 23 s",
+       "label": {
+        "en": "to open nine parts of a map",
+        "vi": "để mở chín phần của một map"
+       }
+      },
+      {
+       "value": "32 → 0.9 s",
+       "label": {
+        "en": "to save ten labelled points",
+        "vi": "để lưu mười điểm đã gắn nhãn"
+       }
+      },
+      {
+       "value": "19",
+       "label": {
+        "en": "shared sound categories",
+        "vi": "nhóm âm thanh dùng chung"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spline-ambience",
+   "slug": "spline-ambience",
+   "kind": "technical",
+   "status": "published",
+   "clearance": "cleared",
+   "year": "2026",
+   "engine": "Unreal Engine 5",
+   "title": {
+    "en": "Drawing ambience along a river",
+    "vi": "Vẽ ambience dọc theo dòng sông"
+   },
+   "state": {
+    "en": "In progress",
+    "vi": "Đang phát triển"
+   },
+   "ai": 1,
+   "tools": "C++, spline tools, MetaSounds",
+   "role": {
+    "en": "Technical sound design, tools",
+    "vi": "Technical sound design, công cụ"
+   },
+   "summary": {
+    "en": "An editor mode for sketching ambience as lines and areas: rivers, roads, shorelines and wind edges.",
+    "vi": "Một editor mode để phác ambience thành đường và vùng: sông, đường đi, bờ nước và rìa gió."
+   },
+   "mine": {
+    "en": "I defined the authoring experience and the four playback modes, and tested it in the editor. The code was written with AI coding agents under my direction.",
+    "vi": "Mình định nghĩa trải nghiệm tạo và bốn chế độ phát, rồi thử trong editor. Phần code được viết cùng AI coding agent dưới sự chỉ đạo của mình."
+   },
+   "team": {
+    "en": "Built on the engine’s spline and water systems.",
+    "vi": "Xây dựng trên hệ thống spline và water của engine."
+   },
+   "blocks": [
+    {
+     "id": "sam1",
+     "type": "flow",
+     "heading": {
+      "en": "Following the listener",
+      "vi": "Bám theo người nghe"
+     },
+     "flow": {
+      "en": "Listener > [Closest point solver] > [Voice pool] > Attenuation > Ambience submix\n[Sketched spline] > [Closest point solver]\n[Painted intensity] > [Voice pool]",
+      "vi": ""
+     }
+    },
+    {
+     "id": "sam2",
+     "type": "text",
+     "heading": {
+      "en": "Sketch first",
+      "vi": "Phác thảo trước"
+     },
+     "text": {
+      "en": "You can draw before the level has any collision, then fit the line to terrain or water later. The solver remembers where it was, so the sound does not jump across a U-bend when the far bank becomes closer.",
+      "vi": "Có thể vẽ trước khi màn chơi có collision, rồi khớp đường vẽ vào địa hình hoặc mặt nước sau. Bộ giải ghi nhớ vị trí trước đó, nên âm thanh không nhảy qua khúc sông chữ U khi bờ bên kia gần hơn."
+     }
+    },
+    {
+     "id": "sam3",
+     "type": "text",
+     "heading": {
+      "en": "Still open",
+      "vi": "Còn mở"
+     },
+     "text": {
+      "en": "The performance target with many splines active has not been proven yet, and the final listening pass is still to come.",
+      "vi": "Mục tiêu hiệu năng khi nhiều spline cùng hoạt động chưa được chứng minh, và vòng nghe cuối vẫn chưa thực hiện."
+     }
+    },
+    {
+     "id": "sam4",
+     "type": "numbers",
+     "heading": {
+      "en": "So far",
+      "vi": "Đến hiện tại"
+     },
+     "items": [
+      {
+       "value": "4",
+       "label": {
+        "en": "playback modes: closest point, multi-point, segmented, area",
+        "vi": "chế độ phát: điểm gần nhất, đa điểm, phân đoạn, vùng"
+       }
+      },
+      {
+       "value": "61",
+       "label": {
+        "en": "automated tests, all passing",
+        "vi": "bài test tự động, tất cả đạt"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "audio-workflows",
    "slug": "audio-workflows",
    "kind": "technical",
@@ -777,12 +970,12 @@
     "vi": "Quy trình tạo, định tuyến, gỡ lỗi và duyệt âm thanh có thể lặp lại trong sản xuất game."
    },
    "mine": {
-    "en": "",
-    "vi": ""
+    "en": "I shaped this loop and the editor tools for browsing and importing sound. Much of the tool code was written with AI coding agents under my direction.",
+    "vi": "Mình định hình vòng lặp này cùng các công cụ duyệt và nhập âm thanh trong editor. Phần lớn code được viết bằng AI coding agent dưới sự chỉ đạo của mình."
    },
    "team": {
-    "en": "",
-    "vi": ""
+    "en": "Teammates contributed to the tools and the base audio runtime.",
+    "vi": "Đồng đội cùng đóng góp cho công cụ và hệ thống âm thanh nền tảng."
    },
    "blocks": [
     {
