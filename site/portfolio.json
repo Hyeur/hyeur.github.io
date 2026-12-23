@@ -433,82 +433,6 @@
    ]
   },
   {
-   "id": "audio-workflows",
-   "slug": "audio-workflows",
-   "kind": "technical",
-   "status": "published",
-   "clearance": "public",
-   "year": "2026",
-   "engine": "Unreal Engine 5",
-   "tools": "REAPER, MetaSounds",
-   "title": {
-    "en": "Audio workflows",
-    "vi": "Quy trình âm thanh"
-   },
-   "role": {
-    "en": "Technical sound design",
-    "vi": "Technical sound design"
-   },
-   "state": {
-    "en": "",
-    "vi": ""
-   },
-   "summary": {
-    "en": "Repeatable authoring, routing, debugging and review for game audio production.",
-    "vi": "Quy trình tạo, định tuyến, gỡ lỗi và duyệt âm thanh có thể lặp lại trong sản xuất game."
-   },
-   "mine": {
-    "en": "",
-    "vi": ""
-   },
-   "team": {
-    "en": "",
-    "vi": ""
-   },
-   "blocks": [
-    {
-     "id": "aw1",
-     "type": "flow",
-     "heading": {
-      "en": "The loop",
-      "vi": "Vòng lặp"
-     },
-     "flow": {
-      "en": "Author in REAPER > Import > Route > Play in engine > Review by ear > Author in REAPER",
-      "vi": "Làm trong REAPER > Nhập vào engine > Định tuyến > Phát trong game > Duyệt bằng tai > Làm trong REAPER"
-     },
-     "caption": {
-      "en": "Each pass ends in the engine, judged by ear in context.",
-      "vi": "Mỗi vòng đều kết thúc trong engine và được đánh giá bằng tai trong ngữ cảnh."
-     }
-    },
-    {
-     "id": "aw2",
-     "type": "video",
-     "heading": {
-      "en": "Listening guide",
-      "vi": "Hướng dẫn lắng nghe"
-     },
-     "start": 9,
-     "media": {
-      "path": "video/listening-guide.mp4",
-      "kind": "video",
-      "size": 1923339,
-      "track": {
-       "dur": 29.748,
-       "lufs": -15,
-       "tp": -0.6,
-       "peaks": "AAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAVCCQEERIIRIJPNJOJJOFFMEDLCCKBBKBCMFFRJJSJIPOKOKJOFFMEEKCDKBBJBBLFFRKKSKJQQLPKKOGFLEFKCDKCBJBBLGGRKKTLJQRMPLLOGGLFFKCDKCBJBBLGGRLLTMKRTNPMMOHGLFGKDDKCCJBBKHHQMMTMKRUOQONOHGLGHKDEKCCKBBKHHQMNTNKRWPQPOOIHLGHKDGLDCKBBLHIQMOTPMRYQRQPPIILJIKFGLDCKBBLHJQNOTQPRaSRSQPIILJJKHGKDDJBBLIJQOPTRQScTRTSPJJMKJKIHKDDJBBKIKPPQTTSSeVRUUQJKMLKKIIKDDIBBKJLPQRSUTRgXRWVQKLMMLKJIJEDIBCKJMPSSSWWRWYRjXQLOMNMKKJJEDJDCMNRPjhOOMOjRPbXOQaRGMQCBQCCWBBUAANAAIBAGAAHAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAMEDRIGQTaNjYOTSTxYUWZQXiTHQUCDSCCTBBRBBNAAJBBJAANAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPFEPXlOIIQyqUYYX6dWJJRYkSKTUCERCCRBBPBBNBBKBAOAAYAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAYGEUdsUJGT5xWaYZ_jVJTObfPLYRDFQCBPBBNBBMBBJBALAASAAVAAVAAVAAVAAXMLZOQaRQaRNbPNaNRaOQbQScPTcMLbNOcPMdMPePQdQObNObPPdSOcTSbTScPRcMQdKReQOfONfSOeUQcPOcORcTRdVSePPdNQccSe04gdcebTcUVdSUeOOeUVdUSdSPceVcbZcUbdVSdUTdVSeWVddUbQTaWVbSSbRZaUSaRVZRRZUUaTUciddNSdTWeTZdZUcUYaWYbXVcVSbdfbWUbWTbzubxebYZaZabfcbZebZbcYlcfZablaaecjbcegdeaedgdpodbdcUfbdaccabbbbglbnmcogccZbfmbdbcludagdnjblhatmaojaotbt3abiZniaedbZmbpibgibfiaYgZceZhhZ5qaimbqeaiiaxgXfkWlgYwhbipcfkcgibngccecincffajlYmlYiuam0aefbkkbmpaklYhkZjvavpaldZneabdaneafjbogaftZddZleZsiZjkayXbedaieal8ajebywdejdavbhfahoajhbtrcldcgecmhcffdkgdejdecdBCaKLV38T63RzjLTUIgeLmkMmzKtnJkkJjeKbUMVUJSTHURHRWKKMNKIKJIGIIHKJKHHLFFLFFKFGKFEKFGIEEGEFHDEMDDOFELEDKDDGEGFDEHEFHFDHDDICDFDDDDCEDCEDEDCCDCCCBCBCBBBCCCBCBBCBBCBBCAACAAEAAFAAJAAVBBbhgW93S0wQeeMRSLVRLrnLt6K4vJumIvnJphLhhLgeHYhGaXHQNKOOLPNJMNJPLLLJMIILGJIHHIHJJIHIGGHFHIFHLFFKHFKEEMFFJEHGFEEFGDGDCDEDDDEDDDDDDCCEDEECCECCDCCCCBDBCDCBCBBBBBBBBCAADAACAADAAJAASEGT7yR62Q2wMZaMXUOSPNmoM11O49PvnOxlNkiNjZMhfLYjObTQQMLPOKNMMQOLLMKIJLIHIHJFHIGIJJ"
-      }
-     },
-     "caption": {
-      "en": "An abstract companion for listening. It is not gameplay footage.",
-      "vi": "Hình ảnh trừu tượng đồng hành cùng phần nghe, không phải cảnh gameplay."
-     }
-    }
-   ]
-  },
-  {
    "id": "attack-audio-profiles",
    "slug": "attack-audio-profiles",
    "kind": "technical",
@@ -824,6 +748,82 @@
        }
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "audio-workflows",
+   "slug": "audio-workflows",
+   "kind": "technical",
+   "status": "published",
+   "clearance": "public",
+   "year": "2026",
+   "engine": "Unreal Engine 5",
+   "tools": "REAPER, MetaSounds",
+   "title": {
+    "en": "Audio workflows",
+    "vi": "Quy trình âm thanh"
+   },
+   "role": {
+    "en": "Technical sound design",
+    "vi": "Technical sound design"
+   },
+   "state": {
+    "en": "",
+    "vi": ""
+   },
+   "summary": {
+    "en": "Repeatable authoring, routing, debugging and review for game audio production.",
+    "vi": "Quy trình tạo, định tuyến, gỡ lỗi và duyệt âm thanh có thể lặp lại trong sản xuất game."
+   },
+   "mine": {
+    "en": "",
+    "vi": ""
+   },
+   "team": {
+    "en": "",
+    "vi": ""
+   },
+   "blocks": [
+    {
+     "id": "aw1",
+     "type": "flow",
+     "heading": {
+      "en": "The loop",
+      "vi": "Vòng lặp"
+     },
+     "flow": {
+      "en": "Author in REAPER > Import > Route > Play in engine > Review by ear > Author in REAPER",
+      "vi": "Làm trong REAPER > Nhập vào engine > Định tuyến > Phát trong game > Duyệt bằng tai > Làm trong REAPER"
+     },
+     "caption": {
+      "en": "Each pass ends in the engine, judged by ear in context.",
+      "vi": "Mỗi vòng đều kết thúc trong engine và được đánh giá bằng tai trong ngữ cảnh."
+     }
+    },
+    {
+     "id": "aw2",
+     "type": "video",
+     "heading": {
+      "en": "Listening guide",
+      "vi": "Hướng dẫn lắng nghe"
+     },
+     "start": 9,
+     "media": {
+      "path": "video/listening-guide.mp4",
+      "kind": "video",
+      "size": 1923339,
+      "track": {
+       "dur": 29.748,
+       "lufs": -15,
+       "tp": -0.6,
+       "peaks": "AAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAZAAVCCQEERIIRIJPNJOJJOFFMEDLCCKBBKBCMFFRJJSJIPOKOKJOFFMEEKCDKBBJBBLFFRKKSKJQQLPKKOGFLEFKCDKCBJBBLGGRKKTLJQRMPLLOGGLFFKCDKCBJBBLGGRLLTMKRTNPMMOHGLFGKDDKCCJBBKHHQMMTMKRUOQONOHGLGHKDEKCCKBBKHHQMNTNKRWPQPOOIHLGHKDGLDCKBBLHIQMOTPMRYQRQPPIILJIKFGLDCKBBLHJQNOTQPRaSRSQPIILJJKHGKDDJBBLIJQOPTRQScTRTSPJJMKJKIHKDDJBBKIKPPQTTSSeVRUUQJKMLKKIIKDDIBBKJLPQRSUTRgXRWVQKLMMLKJIJEDIBCKJMPSSSWWRWYRjXQLOMNMKKJJEDJDCMNRPjhOOMOjRPbXOQaRGMQCBQCCWBBUAANAAIBAGAAHAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAMEDRIGQTaNjYOTSTxYUWZQXiTHQUCDSCCTBBRBBNAAJBBJAANAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPAAPFEPXlOIIQyqUYYX6dWJJRYkSKTUCERCCRBBPBBNBBKBAOAAYAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAdAAYGEUdsUJGT5xWaYZ_jVJTObfPLYRDFQCBPBBNBBMBBJBALAASAAVAAVAAVAAVAAXMLZOQaRQaRNbPNaNRaOQbQScPTcMLbNOcPMdMPePQdQObNObPPdSOcTSbTScPRcMQdKReQOfONfSOeUQcPOcORcTRdVSePPdNQccSe04gdcebTcUVdSUeOOeUVdUSdSPceVcbZcUbdVSdUTdVSeWVddUbQTaWVbSSbRZaUSaRVZRRZUUaTUciddNSdTWeTZdZUcUYaWYbXVcVSbdfbWUbWTbzubxebYZaZabfcbZebZbcYlcfZablaaecjbcegdeaedgdpodbdcUfbdaccabbbbglbnmcogccZbfmbdbcludagdnjblhatmaojaotbt3abiZniaedbZmbpibgibfiaYgZceZhhZ5qaimbqeaiiaxgXfkWlgYwhbipcfkcgibngccecincffajlYmlYiuam0aefbkkbmpaklYhkZjvavpaldZneabdaneafjbogaftZddZleZsiZjkayXbedaieal8ajebywdejdavbhfahoajhbtrcldcgecmhcffdkgdejdecdBCaKLV38T63RzjLTUIgeLmkMmzKtnJkkJjeKbUMVUJSTHURHRWKKMNKIKJIGIIHKJKHHLFFLFFKFGKFEKFGIEEGEFHDEMDDOFELEDKDDGEGFDEHEFHFDHDDICDFDDDDCEDCEDEDCCDCCCBCBCBBBCCCBCBBCBBCBBCAACAAEAAFAAJAAVBBbhgW93S0wQeeMRSLVRLrnLt6K4vJumIvnJphLhhLgeHYhGaXHQNKOOLPNJMNJPLLLJMIILGJIHHIHJJIHIGGHFHIFHLFFKHFKEEMFFJEHGFEEFGDGDCDEDDDEDDDDDDCCEDEECCECCDCCCCBDBCDCBCBBBBBBBBCAADAACAADAAJAASEGT7yR62Q2wMZaMXUOSPNmoM11O49PvnOxlNkiNjZMhfLYjObTQQMLPOKNMMQOLLMKIJLIHIHJFHIGIJJ"
+      }
+     },
+     "caption": {
+      "en": "An abstract companion for listening. It is not gameplay footage.",
+      "vi": "Hình ảnh trừu tượng đồng hành cùng phần nghe, không phải cảnh gameplay."
+     }
     }
    ]
   }
