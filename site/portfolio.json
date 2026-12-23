@@ -51,7 +51,7 @@
    "id": "heavy-impact",
    "title": {
     "en": "Heavy impact",
-    "vi": "Tác động mạnh"
+    "vi": "Va chạm mạnh"
    },
    "status": "published",
    "clearance": "public",
@@ -256,7 +256,7 @@
    },
    "summary": {
     "en": "Layered action feedback designed for clarity, timing and variation.",
-    "vi": "Phản hồi hành động nhiều lớp, ưu tiên độ rõ, thời điểm và sự biến hóa."
+    "vi": "Âm thanh phản hồi hành động nhiều lớp, chú trọng độ rõ, timing và sự đa dạng."
    },
    "mine": {
     "en": "I edited, layered and implemented combat and movement sound: swings, impacts, parries, dodges, footsteps and clothing. Impacts respond to intensity and strike angle, and footsteps change with the surface.",
@@ -324,7 +324,7 @@
      "veiled": true,
      "heading": {
       "en": "Attack study",
-      "vi": "Nghiên cứu đòn đánh"
+      "vi": "Thử nghiệm đòn đánh"
      },
      "start": 4,
      "media": {
@@ -340,7 +340,7 @@
      },
      "caption": {
       "en": "An attack timed inside the editor. The picture is deliberately obscured.",
-      "vi": "Một đòn đánh được canh thời điểm trong editor. Hình ảnh được cố ý làm mờ."
+      "vi": "Một đòn đánh được canh timing trong editor. Hình ảnh được cố ý làm mờ."
      }
     }
    ]
@@ -368,11 +368,11 @@
    },
    "summary": {
     "en": "Atmosphere, spatial detail and mix relationships for interactive spaces.",
-    "vi": "Bầu không khí, chi tiết không gian và quan hệ trộn âm cho môi trường tương tác."
+    "vi": "Không khí, chi tiết không gian và tương quan mix cho môi trường tương tác."
    },
    "mine": {
     "en": "I built ambience for caves and outdoor areas, arranged it in layered palettes, and set up the volumes that change it from space to space.",
-    "vi": "Mình làm ambience cho hang động và khu vực ngoài trời, sắp xếp thành các palette nhiều lớp và thiết lập các vùng chuyển âm thanh giữa những không gian."
+    "vi": "Mình làm ambience cho hang động và khu vực ngoài trời, sắp xếp thành các palette nhiều lớp và thiết lập các volume để ambience thay đổi theo từng không gian."
    },
    "team": {
     "en": "Level art and the base audio runtime were made by others.",
@@ -384,7 +384,7 @@
      "type": "sound",
      "heading": {
       "en": "Ambience",
-      "vi": "Không gian nền"
+      "vi": "Ambience"
      },
      "sound": "world-ambience",
      "caption": {
@@ -411,7 +411,7 @@
      "veiled": true,
      "heading": {
       "en": "Teleport study",
-      "vi": "Nghiên cứu dịch chuyển"
+      "vi": "Thử nghiệm dịch chuyển"
      },
      "start": 2,
      "media": {
@@ -460,11 +460,11 @@
    },
    "mine": {
     "en": "I defined the data model and authoring flow, chose the trade-offs, and signed off the result by ear. The code was written with AI coding agents under my direction.",
-    "vi": "Mình định nghĩa mô hình dữ liệu và quy trình tạo, chọn các đánh đổi và nghiệm thu bằng tai. Phần code được viết cùng AI coding agent dưới sự chỉ đạo của mình."
+    "vi": "Mình định nghĩa mô hình dữ liệu và quy trình authoring, quyết định các điểm đánh đổi và nghe nghiệm thu kết quả. Phần code được viết cùng AI coding agent, theo định hướng của mình."
    },
    "team": {
     "en": "Animation, combat design and the base audio runtime were made by others.",
-    "vi": "Animation, thiết kế chiến đấu và audio runtime nền tảng do các thành viên khác thực hiện."
+    "vi": "Animation, thiết kế chiến đấu và hệ thống âm thanh nền tảng do các thành viên khác thực hiện."
    },
    "blocks": [
     {
@@ -476,7 +476,7 @@
      },
      "text": {
       "en": "Attack sounds were notifies placed by hand on each animation. Changing how a character sounded meant opening every montage, and nothing stopped a sound from drifting away from its hit.",
-      "vi": "Âm thanh đòn đánh là các notify đặt tay trên từng animation. Muốn đổi chất âm của một nhân vật phải mở mọi montage, và không gì ngăn âm thanh lệch khỏi cú đánh."
+      "vi": "Âm thanh đòn đánh là các notify được đặt thủ công trên từng animation. Muốn đổi chất âm của một nhân vật phải mở mọi montage, và không gì ngăn âm thanh lệch khỏi cú đánh."
      }
     },
     {
@@ -504,7 +504,7 @@
      },
      "text": {
       "en": "- **The first hit is never late.** Each profile is loaded with its attacker instead of on demand. It costs memory and removes the risk of a silent opening beat.\n- **Tails survive a new combo.** Starting another sequence ends the logic, and the MetaSound keeps running so the last hit rings out.\n- **Audio can fail quietly.** Bad data skips the sound and never interrupts gameplay.",
-      "vi": "- **Cú đánh đầu không bao giờ trễ.** Mỗi profile được nạp cùng nhân vật thay vì nạp khi cần. Tốn thêm bộ nhớ, đổi lại nhịp mở đầu không bị câm.\n- **Đuôi âm không bị cắt.** Chuỗi đòn mới chỉ kết thúc phần logic, MetaSound vẫn chạy để cú đánh trước ngân hết.\n- **Audio được phép lỗi trong im lặng.** Dữ liệu sai thì bỏ qua âm thanh, không bao giờ làm gián đoạn gameplay."
+      "vi": "- **Cú đánh đầu không bao giờ trễ.** Mỗi profile được nạp cùng nhân vật thay vì nạp khi cần. Tốn thêm bộ nhớ, đổi lại nhịp mở đầu không bị câm.\n- **Đuôi âm không bị cắt.** Chuỗi đòn mới chỉ kết thúc phần logic, MetaSound vẫn chạy để cú đánh trước ngân hết.\n- **Audio lỗi thì lặng lẽ bỏ qua.** Dữ liệu sai thì âm thanh không phát, nhưng không bao giờ làm gián đoạn gameplay."
      }
     },
     {
@@ -516,7 +516,7 @@
      },
      "text": {
       "en": "A converter reads the existing notifies, groups them into beats three different ways, and lists anything it could not carry over. The whole conversion is one undo step.",
-      "vi": "Công cụ chuyển đổi đọc các notify có sẵn, gom thành nhịp theo ba cách và liệt kê những gì không chuyển được. Toàn bộ thao tác là một bước undo."
+      "vi": "Công cụ chuyển đổi đọc các notify có sẵn, gom thành nhịp theo ba cách và liệt kê những gì không chuyển được. Toàn bộ quá trình chuyển đổi gói gọn trong một bước undo."
      }
     },
     {
@@ -580,11 +580,11 @@
    },
    "mine": {
     "en": "I wrote the rules, designed the presets and the interface, and tested it on real project files. The code was written with AI coding agents under my direction.",
-    "vi": "Mình viết bộ quy tắc, thiết kế preset và giao diện, rồi thử trên tệp thật của dự án. Phần code được viết cùng AI coding agent dưới sự chỉ đạo của mình."
+    "vi": "Mình viết bộ quy tắc, thiết kế preset và giao diện, rồi thử trên tệp thật của dự án. Phần code được viết cùng AI coding agent, theo định hướng của mình."
    },
    "team": {
     "en": "Loudness targets started from a shared team reference. Teammates reviewed and contributed fixes.",
-    "vi": "Mục tiêu loudness xuất phát từ tài liệu chung của nhóm. Đồng đội đã review và đóng góp sửa lỗi."
+    "vi": "Mục tiêu loudness xuất phát từ tài liệu chung của nhóm. Đồng đội đã review và đóng góp các bản sửa lỗi."
    },
    "blocks": [
     {
@@ -600,7 +600,7 @@
      },
      "caption": {
       "en": "Errors stop a file. Warnings let it through, so older material never blocks the team.",
-      "vi": "Lỗi sẽ chặn tệp. Cảnh báo vẫn cho qua, nên tư liệu cũ không làm cả nhóm bị kẹt."
+      "vi": "Lỗi sẽ chặn tệp. Cảnh báo vẫn cho qua, nên tệp cũ không làm cả nhóm bị kẹt."
      }
     },
     {
@@ -612,7 +612,7 @@
      },
      "text": {
       "en": "Integrated loudness, true peak at 4x oversampling, leading and trailing silence, clipping, DC offset, mono files saved as stereo, and the seam of a loop. Analysis runs off the main thread, so the editor stays usable.",
-      "vi": "Loudness tích hợp, true peak với oversampling 4x, khoảng lặng đầu và cuối, clipping, lệch DC, tệp mono lưu thành stereo và điểm nối của loop. Phân tích chạy ngoài luồng chính nên editor vẫn mượt."
+      "vi": "Integrated loudness, true peak với oversampling 4x, khoảng lặng đầu và cuối, clipping, DC offset, tệp mono lưu thành stereo và điểm nối của loop. Phân tích chạy ngoài luồng chính nên editor vẫn mượt."
      }
     },
     {
@@ -691,7 +691,7 @@
    },
    "team": {
     "en": "The base audio runtime and final limiter were built with others.",
-    "vi": "Audio runtime nền tảng và limiter cuối được xây dựng cùng các thành viên khác."
+    "vi": "Hệ thống âm thanh nền tảng và limiter cuối được xây dựng cùng các thành viên khác."
    },
    "blocks": [
     {
@@ -699,7 +699,7 @@
      "type": "flow",
      "heading": {
       "en": "Routing",
-      "vi": "Định tuyến"
+      "vi": "Routing"
      },
      "flow": {
       "en": "Dialogue > [Dialogue submix] > Master > Limiter\nImpacts > [Combat submix] > Master\nMusic > [Music submix] > Master\nAmbience > [Ambience submix] > Master",
@@ -711,7 +711,7 @@
      "type": "text",
      "heading": {
       "en": "What gives way to what",
-      "vi": "Cái gì nhường cho cái gì"
+      "vi": "Âm nào nhường âm nào"
      },
      "text": {
       "en": "Impacts from the environment duck during combat so the player’s own hits stay clear. Dialogue, parries and finishers each have their own sidechain, because each needs a different amount of room.",
@@ -775,11 +775,11 @@
    },
    "summary": {
     "en": "Draw what you should hear on a picture of the level. The pipeline builds the sound brief, the REAPER project and the import.",
-    "vi": "Vẽ những gì cần nghe lên ảnh màn chơi. Pipeline tạo brief âm thanh, project REAPER và bước nhập vào engine."
+    "vi": "Vẽ những âm thanh cần có lên ảnh màn chơi. Pipeline tạo brief âm thanh, project REAPER và bước nhập vào engine."
    },
    "mine": {
     "en": "I designed the workflow and the category catalogue, and tested it on one map. The code was written with AI coding agents under my direction.",
-    "vi": "Mình thiết kế quy trình và danh mục âm thanh, rồi thử trên một map. Phần code được viết cùng AI coding agent dưới sự chỉ đạo của mình."
+    "vi": "Mình thiết kế quy trình và danh mục âm thanh, rồi thử trên một map. Phần code được viết cùng AI coding agent, theo định hướng của mình."
    },
    "team": {
     "en": "Level images come from the team’s existing level audit.",
@@ -875,7 +875,7 @@
    },
    "mine": {
     "en": "I defined the authoring experience and the four playback modes, and tested it in the editor. The code was written with AI coding agents under my direction.",
-    "vi": "Mình định nghĩa trải nghiệm tạo và bốn chế độ phát, rồi thử trong editor. Phần code được viết cùng AI coding agent dưới sự chỉ đạo của mình."
+    "vi": "Mình định nghĩa trải nghiệm authoring và bốn chế độ phát, rồi thử trong editor. Phần code được viết cùng AI coding agent, theo định hướng của mình."
    },
    "team": {
     "en": "Built on the engine’s spline and water systems.",
@@ -903,7 +903,7 @@
      },
      "text": {
       "en": "You can draw before the level has any collision, then fit the line to terrain or water later. The solver remembers where it was, so the sound does not jump across a U-bend when the far bank becomes closer.",
-      "vi": "Có thể vẽ trước khi màn chơi có collision, rồi khớp đường vẽ vào địa hình hoặc mặt nước sau. Bộ giải ghi nhớ vị trí trước đó, nên âm thanh không nhảy qua khúc sông chữ U khi bờ bên kia gần hơn."
+      "vi": "Có thể vẽ trước khi màn chơi có collision, rồi khớp đường vẽ vào địa hình hoặc mặt nước sau. Solver ghi nhớ vị trí trước đó, nên ở khúc sông chữ U, âm thanh không nhảy sang bờ bên kia khi bờ đó trở nên gần hơn."
      }
     },
     {
@@ -911,11 +911,11 @@
      "type": "text",
      "heading": {
       "en": "Still open",
-      "vi": "Còn mở"
+      "vi": "Còn bỏ ngỏ"
      },
      "text": {
       "en": "The performance target with many splines active has not been proven yet, and the final listening pass is still to come.",
-      "vi": "Mục tiêu hiệu năng khi nhiều spline cùng hoạt động chưa được chứng minh, và vòng nghe cuối vẫn chưa thực hiện."
+      "vi": "Mục tiêu hiệu năng khi nhiều spline cùng hoạt động chưa được kiểm chứng, và vòng nghe cuối vẫn chưa thực hiện."
      }
     },
     {
@@ -923,7 +923,7 @@
      "type": "numbers",
      "heading": {
       "en": "So far",
-      "vi": "Đến hiện tại"
+      "vi": "Đến nay"
      },
      "items": [
       {
@@ -967,11 +967,11 @@
    },
    "summary": {
     "en": "Repeatable authoring, routing, debugging and review for game audio production.",
-    "vi": "Quy trình tạo, định tuyến, gỡ lỗi và duyệt âm thanh có thể lặp lại trong sản xuất game."
+    "vi": "Quy trình tạo, routing, debug và duyệt âm thanh trong sản xuất game, có thể áp dụng lặp lại."
    },
    "mine": {
     "en": "I shaped this loop and the editor tools for browsing and importing sound. Much of the tool code was written with AI coding agents under my direction.",
-    "vi": "Mình định hình vòng lặp này cùng các công cụ duyệt và nhập âm thanh trong editor. Phần lớn code được viết bằng AI coding agent dưới sự chỉ đạo của mình."
+    "vi": "Mình định hình quy trình lặp này cùng các công cụ duyệt và nhập âm thanh trong editor. Nhiều phần code của các công cụ này được viết cùng AI coding agent, theo định hướng của mình."
    },
    "team": {
     "en": "Teammates contributed to the tools and the base audio runtime.",
@@ -983,15 +983,15 @@
      "type": "flow",
      "heading": {
       "en": "The loop",
-      "vi": "Vòng lặp"
+      "vi": "Quy trình lặp"
      },
      "flow": {
       "en": "Author in REAPER > Import > Route > Play in engine > Review by ear > Author in REAPER",
-      "vi": "Làm trong REAPER > Nhập vào engine > Định tuyến > Phát trong game > Duyệt bằng tai > Làm trong REAPER"
+      "vi": "Làm trong REAPER > Nhập vào engine > Routing > Phát trong engine > Nghe duyệt > Làm trong REAPER"
      },
      "caption": {
       "en": "Each pass ends in the engine, judged by ear in context.",
-      "vi": "Mỗi vòng đều kết thúc trong engine và được đánh giá bằng tai trong ngữ cảnh."
+      "vi": "Mỗi vòng đều kết thúc trong engine và được nghe đánh giá trong đúng ngữ cảnh."
      }
     },
     {
@@ -999,7 +999,7 @@
      "type": "video",
      "heading": {
       "en": "Listening guide",
-      "vi": "Hướng dẫn lắng nghe"
+      "vi": "Hướng dẫn nghe"
      },
      "start": 9,
      "media": {
@@ -1015,7 +1015,7 @@
      },
      "caption": {
       "en": "An abstract companion for listening. It is not gameplay footage.",
-      "vi": "Hình ảnh trừu tượng đồng hành cùng phần nghe, không phải cảnh gameplay."
+      "vi": "Hình ảnh trừu tượng đi kèm phần nghe, không phải cảnh gameplay."
      }
     }
    ]
@@ -1040,14 +1040,14 @@
    },
    "text": {
     "en": "Combat, character, environment and cinematic sound, plus the tools and mix structure behind them.",
-    "vi": "Âm thanh chiến đấu, nhân vật, môi trường và điện ảnh, cùng các công cụ và cấu trúc mix phía sau."
+    "vi": "Âm thanh chiến đấu, nhân vật, môi trường và cinematic, cùng các công cụ và cấu trúc mix phía sau."
    }
   }
  ],
  "about": {
   "text": {
    "en": "I’m a sound designer who also builds the systems behind the sound. I enjoy the whole path: designing a sound, placing it in the engine, mixing it, then finding out why it misbehaves.\n\nI care about sound that tells the player something, and about workflows another designer can pick up without asking me.",
-   "vi": "Mình là sound designer và cũng xây dựng các hệ thống phía sau âm thanh. Mình thích trọn vẹn hành trình đó: thiết kế một âm thanh, đưa vào engine, trộn âm, rồi tìm ra vì sao nó chưa đúng.\n\nMình quan tâm đến âm thanh biết nói điều gì đó với người chơi, và những quy trình mà designer khác có thể dùng ngay không cần hỏi."
+   "vi": "Mình là sound designer và cũng xây dựng các hệ thống phía sau âm thanh. Mình thích toàn bộ quá trình: thiết kế một âm thanh, đưa vào engine, mix, rồi tìm ra vì sao nó chạy không đúng.\n\nMình quan tâm đến âm thanh truyền tải được điều gì đó cho người chơi, và những quy trình mà designer khác có thể dùng ngay mà không cần hỏi mình."
   },
   "tools": [
    {
