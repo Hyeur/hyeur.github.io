@@ -507,9 +507,151 @@
      }
     }
    ]
+  },
+  {
+   "id": "attack-audio-profiles",
+   "slug": "attack-audio-profiles",
+   "kind": "technical",
+   "status": "published",
+   "clearance": "cleared",
+   "year": "2026",
+   "engine": "Unreal Engine 5",
+   "title": {
+    "en": "Attack audio as data",
+    "vi": "Âm thanh đòn đánh dưới dạng dữ liệu"
+   },
+   "state": {
+    "en": "In production",
+    "vi": "Đang dùng trong sản xuất"
+   },
+   "ai": 1,
+   "tools": "MetaSounds, C++, animation tools",
+   "role": {
+    "en": "Technical sound design",
+    "vi": "Technical sound design"
+   },
+   "summary": {
+    "en": "One profile per attacker holds every sound in every combo, so a designer can retune a fight without touching the animations.",
+    "vi": "Mỗi nhân vật tấn công có một profile chứa mọi âm thanh của mọi combo, để designer chỉnh lại trận đánh mà không cần động vào animation."
+   },
+   "mine": {
+    "en": "I defined the data model and authoring flow, chose the trade-offs, and signed off the result by ear. The code was written with AI coding agents under my direction.",
+    "vi": "Mình định nghĩa mô hình dữ liệu và quy trình tạo, chọn các đánh đổi và nghiệm thu bằng tai. Phần code được viết cùng AI coding agent dưới sự chỉ đạo của mình."
+   },
+   "team": {
+    "en": "Animation, combat design and the base audio runtime were made by others.",
+    "vi": "Animation, thiết kế chiến đấu và audio runtime nền tảng do các thành viên khác thực hiện."
+   },
+   "blocks": [
+    {
+     "id": "aap1",
+     "type": "text",
+     "heading": {
+      "en": "The problem",
+      "vi": "Vấn đề"
+     },
+     "text": {
+      "en": "Attack sounds were notifies placed by hand on each animation. Changing how a character sounded meant opening every montage, and nothing stopped a sound from drifting away from its hit.",
+      "vi": "Âm thanh đòn đánh là các notify đặt tay trên từng animation. Muốn đổi chất âm của một nhân vật phải mở mọi montage, và không gì ngăn âm thanh lệch khỏi cú đánh."
+     }
+    },
+    {
+     "id": "aap2",
+     "type": "flow",
+     "heading": {
+      "en": "How a beat becomes sound",
+      "vi": "Từ một nhịp đánh đến âm thanh"
+     },
+     "flow": {
+      "en": "Attack animation > [Beat notify] > [Attack audio component] > [Persistent MetaSound] > Combat submix\nAttacker > [Attack profile] > [Attack audio component]",
+      "vi": ""
+     },
+     "caption": {
+      "en": "The animation supplies timing. The profile supplies everything else: sounds, layer, parameters and socket.",
+      "vi": "Animation cung cấp thời điểm. Profile cung cấp mọi thứ còn lại: âm thanh, lớp, tham số và socket."
+     }
+    },
+    {
+     "id": "aap3",
+     "type": "text",
+     "heading": {
+      "en": "Choices that mattered",
+      "vi": "Những lựa chọn quan trọng"
+     },
+     "text": {
+      "en": "- **The first hit is never late.** Each profile is loaded with its attacker instead of on demand. It costs memory and removes the risk of a silent opening beat.\n- **Tails survive a new combo.** Starting another sequence ends the logic, and the MetaSound keeps running so the last hit rings out.\n- **Audio can fail quietly.** Bad data skips the sound and never interrupts gameplay.",
+      "vi": "- **Cú đánh đầu không bao giờ trễ.** Mỗi profile được nạp cùng nhân vật thay vì nạp khi cần. Tốn thêm bộ nhớ, đổi lại nhịp mở đầu không bị câm.\n- **Đuôi âm không bị cắt.** Chuỗi đòn mới chỉ kết thúc phần logic, MetaSound vẫn chạy để cú đánh trước ngân hết.\n- **Audio được phép lỗi trong im lặng.** Dữ liệu sai thì bỏ qua âm thanh, không bao giờ làm gián đoạn gameplay."
+     }
+    },
+    {
+     "id": "aap4",
+     "type": "text",
+     "heading": {
+      "en": "Bringing old work across",
+      "vi": "Chuyển dữ liệu cũ sang"
+     },
+     "text": {
+      "en": "A converter reads the existing notifies, groups them into beats three different ways, and lists anything it could not carry over. The whole conversion is one undo step.",
+      "vi": "Công cụ chuyển đổi đọc các notify có sẵn, gom thành nhịp theo ba cách và liệt kê những gì không chuyển được. Toàn bộ thao tác là một bước undo."
+     }
+    },
+    {
+     "id": "aap5",
+     "type": "numbers",
+     "heading": {
+      "en": "Checked",
+      "vi": "Kiểm chứng"
+     },
+     "items": [
+      {
+       "value": "1",
+       "label": {
+        "en": "undo step for a full conversion",
+        "vi": "bước undo cho toàn bộ chuyển đổi"
+       }
+      },
+      {
+       "value": "3",
+       "label": {
+        "en": "ways to group existing notifies into beats",
+        "vi": "cách gom notify có sẵn thành nhịp"
+       }
+      },
+      {
+       "value": "73",
+       "label": {
+        "en": "automated tests, all passing in the last recorded run",
+        "vi": "bài test tự động, tất cả đạt trong lần chạy gần nhất"
+       }
+      }
+     ]
+    }
+   ]
   }
  ],
- "experience": [],
+ "experience": [
+  {
+   "id": "current",
+   "status": "published",
+   "clearance": "cleared",
+   "title": {
+    "en": "Sound Designer and Technical Sound Designer",
+    "vi": "Sound Designer và Technical Sound Designer"
+   },
+   "org": {
+    "en": "Unannounced action game, Unreal Engine 5",
+    "vi": "Game hành động chưa công bố, Unreal Engine 5"
+   },
+   "period": {
+    "en": "2025 to now",
+    "vi": "2025 đến nay"
+   },
+   "text": {
+    "en": "Combat, character, environment and cinematic sound, plus the tools and mix structure behind them.",
+    "vi": "Âm thanh chiến đấu, nhân vật, môi trường và điện ảnh, cùng các công cụ và cấu trúc mix phía sau."
+   }
+  }
+ ],
  "about": {
   "text": {
    "en": "I’m a sound designer who also builds the systems behind the sound. I enjoy the whole path: designing a sound, placing it in the engine, mixing it, then finding out why it misbehaves.\n\nI care about sound that tells the player something, and about workflows another designer can pick up without asking me.",
