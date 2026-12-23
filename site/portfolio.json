@@ -230,6 +230,50 @@
     "peaks": "AAEAAEAAFAAFAAGAAGAAEAADAADAADAADAADAAFAAGAAGAAHAAHAAHAAGAAHABJAAIAAGBBDBABBAAACABBBBBCBBFBBGBBHBBHCBHBBHBBHBBGABEABDBBDBBEADEBADBADABEBBEBBEBBFBAEBBCACBCCBCABACDBBFABFDBEBBDACEBBEBBEBBECADACCDBBCABBEBBCBEBBDBBBECCADCBFCCHBCHDDFFEFBEFJCGGDGCDFCFECBECDEBEFDBGBCGDFICDICBECDBAEAHDAGHABGAEAAGEBAGCEEDIDFBBHEDIWgIDDHIEGJEFDJGFCIDGJEFIHDGCPELAEIFFDOHHKGKAEHPCCJDFFDJADFIEGHFCIENCCGLBANBMEBKGBCLCOGEEPFNMGGMHDJHHFGIGGKLHELIGJIFGGMDDLKCDNCBHCIACGFCBHDEHEHEEFCGCDHDGFDHCJAAGFAEOCMGDHQDNACFIDDHDJFDGEDBMBMLAMKAELBHBDCMFSJHGJHDDFAICEFAJABCDDGIGGFHIDHFDFEHEBJESLFKOFKTDdOBdQBATAUSBQPDPNGIPILJJFKILDFHQDQSCUIBBYBXbCZZDQaDPRCdhBlNBDTCPRENQGLNGHMFULCRcCNWEORGLEINCHSLENgBoaBugBVgBbABXrCDRCkMCkIBARBSRBWPBPWCZBBCPBXTBQDCARDLMEjSEQdERPEcPEpmF6_FpYGIXFKODQFCXDBAjBaFAMMBKbCYGDLHFPKEHlDTNCSABIKCGYCPACeaEFNFKNFFJDaDCNaDHOGJTKLIKQFHTLGDSFHTEdLEBVDhNDWcDPODVIEMOGLTIRRGRJEAYEXLEHVFaJFMKFDMEPIEOYENUDYACMZDMMGMQITHJJNKLJILOFVEDORDJODRDEJYESZFJLGPMGIFGKKGLKFFKFMDHIHJGKKHGKFELFELCHKGDKDCMCDNCDKDBICCIBBIBAJAAJAAKAANAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAOAAO",
     "size": 907890
    }
+  },
+  {
+   "id": "parry-single",
+   "title": {
+    "en": "Parry",
+    "vi": "Parry"
+   },
+   "status": "published",
+   "clearance": "cleared",
+   "inReel": false,
+   "media": {
+    "path": "site/media/audio-a1dcf13.wav",
+    "kind": "audio",
+    "size": 550124,
+    "dur": 1.91,
+    "sr": 48000,
+    "bits": 24,
+    "ch": 2,
+    "lufs": -12.4,
+    "tp": 0.5,
+    "peaks": "fSJ8zJY9J-_JseK__L88M_3MixMpiM81O_3Q64Ss_T0nTwiS1_Rn_P--OtrNc_Nv1OzcOi_P2yPtqOm6M-WKcyJm-I6cHq9IZkJrwKugMttMnoNohOddQjXSahUfeTlXPiiMZeLkZKicKWdJabJfZITdHZbGfSFXXFQdEXeFmLFghGVhHcbIjXKVkLVeMkgMVWNXhMgcLaXKWYKPfKWQMaRORWQTWSWYTPTSSXRVTQZRQNUQMPORPMTMKQMIGTHMKHPJIINJJMLLFMIKMKIKLFIKFHDNHIKHHFIGLIJCIGJHFKIIEJIJJHJJGCHFLFDJEICEHEEDGFFFGEFFFGFJDFFGFEGGEGHDFHGEFHDEEFDCIDEFDGDEGDFEFHEGKFELEFLEGJFEJFFJFFLEFMEFMEGLECJEDHDGGCFFEDFECFEEHEFJDDMEDNEELDEICFGEEGFCGDDIDDJDDKECJDDIDDHCEGDDFDCEDCEDDFCEGCDGDCGCCFCDEBEECCECCEDBFCBFCCGCBFBCFBCFCBGCBHCCKCCMCBLCCIACGBBFCBEBBFBBGBCHBBIBBJBBLBBNBBOBBPBBPBBPBBPBBPBBQBBPBBOBBNBBMBAKBBJBBHBAHBAGBAGABHABJBBMBBQBBQABNBAKBAKBBLBBOBBRABSABRBAQBBNABLBBJBAIAAJAAMAARAAYABcAAcAAbAAaAAZAAYAAXAAWBAXAAXAAYAAaAAcAAeAAfAAfAAdAAbAAaAAbAAcAAeAAhAAjAAlAAlAAlAAkAAkAAkAAkAAlAAlAAlAAlAAlAAlAAlAAkAAkAAkAAkAAlAAlAAlAAmAAmAAmAAmAAmAAmAAmAAmAAnAAnAAmAAmAAnAAnAAoAAoAAoAAoAAnAAnAAmAAmAAmAAmAAmAAmAAmAAmAAmAAmAAmAAmAAlAAlAAlAAlAAmAAnAAoAAoAAnAAnAAmAAmAAlAAlAAlAAmAAmAAmAAmAAmAAmAAmAAmAAlAAlAAmAAmAAmAAmAAlAAkAAkAAkAAlAAlAAlAAlAAlAAlAAlAAlAAkAAkAAkAAkAAkAAkAAkAAjAAjAAjAAkAAlAAmAAlAAlAAkAAkAAkAAjAAjAAjAAjAAjAAjAAjAAkAAkAAlAAlAAlAAkAAkAAlAAlAAlAAkAAkAAkAAkAAkAAkAAkAAkAAkAAlAAlAAlAAlAAmAAmAAlAAlAAkAAkAAkAAlAAlAAlAAlAAlAAmAAmAAmAAlAAlAAlAAlAAkAAkAAkAAkAAlAAlAAlAAlAAlAAlAAlAAlAAlAAmAAmAAmAAmAAmAAmAAlAAlAAlAAlAAlAAmAAlAAlAAlAAlAAkAAkAAkAAkAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAlAAkAAkAAkAAkAAkAAkAAlAAlAAkAAkAAj"
+   }
+  },
+  {
+   "id": "parry-payoff",
+   "title": {
+    "en": "Parry payoff",
+    "vi": "Parry, đòn thưởng"
+   },
+   "status": "published",
+   "clearance": "cleared",
+   "inReel": false,
+   "media": {
+    "path": "site/media/audio-6a3ff81.wav",
+    "kind": "audio",
+    "size": 554192,
+    "dur": 1.924,
+    "sr": 48000,
+    "bits": 24,
+    "ch": 2,
+    "lufs": -13.9,
+    "tp": 0.4,
+    "peaks": "AAZAAjAAnBAicYc__W98R2_O8pL_AJRuIWuIbfKuxL-7Ls_J-BHb7FbqEA_D8dC_ACyfCo_DJ6Fl3Hy2KviN-qP8qP11O2vMW-LZ5LicMljM-iK9cI7gGm7FO8F-cGfoHviIsmGauE3IC6ABZoAA5BA4CCzE3CGMlJqILTQLpLJoFHZMGFrGZIGjIH6eHYNHAZGAvFNsFRWGYQGYHEvADZGCTUCBdCZUCcEDXFFNVILRKISKFXIEdGNVFZPEhAEbEELUEHUEVGDeACQRCDeCDaDJNELNFYAFVTGMKHFRJJQNJMRHRSLORNMPONMHSJMMFVJDTNBAdAAlAIcAZBAbAAPRBAbBEaCUWCbFDRJEHOHKPLNOQHMQEONKPKQOIEXHGaHNJJOLNLHPQELTDHXKEONEBTDAPDCVDQDCXDCLOCDQCINCdEBYABHUBARBATDQKEIGHOLJLJMJNPKNRKGUMIWLGXJIVMIQKGLEMIERHKNGOFGOEHKFKIJONMSOMWLHYPOYJMXOLVKLSKHRJGQFLQJLQJNQLNQSKQHMQILQHMRHKSIEVKHXLGXIJVLKSIHQJPRLHTJLSJIPJFMKFKMFJJKKFMLKMLMNKOEIPFGLIFBJFEKGJIHLFKMHPJIUKHYIJYLGVFGRGIOFJMEMLHKJKJIQHHNCHIGILILDJPFJRCLQHIOIIOLGPKHSIGXIHcHKdFGbEJZEEaGKaEDYJFTIEPHFNEHMFGNHGQFETIEYFFcEEdGFaFFYGHWEHUGFSFDQGFPFGODFOIEOHEOFEODGODEPGDSFEVDFXEEYDFXDHXCDXDEXEFXEEXHEWDDWDEWDEXDCYDDZECYDDWDCUDETEDSDDSDESCFRDDSDCUDCXDDaCCaDCXCCTDCRCCQDBRCDSCCUCBVCBXBCYBCZCBYDCWDCVCCVCDXCBZDBbCBcBBbBBaCBZCCZBBZCCbBBbCCaCBYBBXBBXBBZBBbBBcCCdCCfBCgCCgBBeABcABbBBZBBYBBWCBVBBVBBWBBXBBXBBXBBWBBWBBXBBXBBXBBVBBTBBSABRBBRBBTBBWBBXBBXBBXBBYBBaBBbBBbBBZBBYBAYABZBBcBBeABgBBgABfABdBBbBBaBBaABbBBcBBdBBeABfBAhBBiBBjABjBBhBBfBBcBBaBBYBBXABXBBYBAZBAaBBbBBcBBdABeAAfABfBBfBBfAAfAAfBBfAAfABeBBeAAeAAfBAgAAhABhABhAAhBAhBAiBAiAAiAAiBBiAAiAAiAAiAAiAAhAAhAAhAAhAAhAAhAAhAAhAAiAAiAAjBAjAAiAAhAAgAAgAAgAAgAAgAAhAAhAAhABhAAhAAhAAhAAiAAiAAjAAjAAiAAhAAgAAgAAgAAgAAgAAgAAgAAhAAiAAiAAjAAjAAiAAiAAiAAiAAiAAiAAhAAhAAgAAfAAfAAe"
+   }
   }
  ],
  "work": [
@@ -745,6 +789,167 @@
        "label": {
         "en": "dedicated sidechain compressors",
         "vi": "sidechain compressor riêng"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "impact-parry-footsteps",
+   "slug": "impact-parry-footsteps",
+   "kind": "design",
+   "status": "published",
+   "clearance": "cleared",
+   "year": "2026",
+   "engine": "Unreal Engine 5",
+   "title": {
+    "en": "Hits, parries and footsteps",
+    "vi": "Va chạm, parry và bước chân"
+   },
+   "state": {
+    "en": "In production",
+    "vi": "Đang dùng trong sản xuất"
+   },
+   "tools": "MetaSounds, REAPER",
+   "role": {
+    "en": "Sound design, implementation",
+    "vi": "Thiết kế âm thanh, triển khai"
+   },
+   "summary": {
+    "en": "The sounds a player hears most, built to stay informative after the thousandth time.",
+    "vi": "Những âm thanh người chơi nghe nhiều nhất, được thiết kế để vẫn truyền tải thông tin sau lần nghe thứ một nghìn."
+   },
+   "mine": {
+    "en": "I designed the sounds and built and tuned most of the MetaSounds for impacts, parries and footsteps.",
+    "vi": "Mình thiết kế âm thanh, xây dựng và tinh chỉnh phần lớn MetaSound cho va chạm, parry và bước chân."
+   },
+   "team": {
+    "en": "Combat design, animation and effects were made by others.",
+    "vi": "Thiết kế chiến đấu, animation và hiệu ứng hình ảnh do các thành viên khác thực hiện."
+   },
+   "blocks": [
+    {
+     "id": "ipf1",
+     "type": "text",
+     "heading": {
+      "en": "Impact",
+      "vi": "Va chạm"
+     },
+     "text": {
+      "en": "Hit sounds respond to how hard the blow lands and the angle it comes from, then to the surface it meets: flesh, wood, stone, ceramic or paper.",
+      "vi": "Âm thanh va chạm phản hồi theo lực đánh và góc đánh, rồi theo bề mặt: da thịt, gỗ, đá, gốm hay giấy."
+     }
+    },
+    {
+     "id": "ipf2",
+     "type": "text",
+     "heading": {
+      "en": "Parry",
+      "vi": "Parry"
+     },
+     "text": {
+      "en": "A run of perfect parries fills a streak. The next one gets its own, heavier sound, and the normal parry is held back so the payoff has the moment to itself.",
+      "vi": "Các lần perfect parry liên tiếp sẽ làm đầy chuỗi. Lần tiếp theo có âm thanh riêng, nặng hơn, còn tiếng parry thường được giữ lại để khoảnh khắc đó thật sự nổi bật."
+     }
+    },
+    {
+     "id": "ipf3",
+     "type": "compare",
+     "heading": {
+      "en": "One parry, then the payoff",
+      "vi": "Một lần parry, rồi đến đòn thưởng"
+     },
+     "a": "parry-single",
+     "b": "parry-payoff",
+     "labelA": {
+      "en": "A parry",
+      "vi": "Parry thường"
+     },
+     "labelB": {
+      "en": "The payoff",
+      "vi": "Đòn thưởng"
+     },
+     "caption": {
+      "en": "One source sound for each, played outside the game at matched loudness. The payoff has more low end and a longer ring.",
+      "vi": "Mỗi bên là một âm thanh nguồn, phát ngoài game ở cùng mức loudness. Đòn thưởng nhiều âm trầm hơn và ngân dài hơn."
+     }
+    }
+   ]
+  },
+  {
+   "id": "out-of-the-box",
+   "slug": "out-of-the-box",
+   "kind": "design",
+   "status": "published",
+   "clearance": "public",
+   "year": "2024",
+   "engine": "Unity",
+   "title": {
+    "en": "Out of the Box",
+    "vi": "Out of the Box"
+   },
+   "state": {
+    "en": "Released on itch.io",
+    "vi": "Đã phát hành trên itch.io"
+   },
+   "tools": "",
+   "role": {
+    "en": "Sound design",
+    "vi": "Thiết kế âm thanh"
+   },
+   "summary": {
+    "en": "A Tetris and 3D platformer mix made for GMTK Game Jam 2024. Stack the blocks, climb them, and stay above the glitch.",
+    "vi": "Game kết hợp Tetris và platformer 3D, làm cho GMTK Game Jam 2024. Xếp khối, leo lên và chạy khỏi biển glitch đang dâng."
+   },
+   "mine": {
+    "en": "I was the sound designer.",
+    "vi": "Mình là sound designer của nhóm."
+   },
+   "team": {
+    "en": "Made by a team of eleven, all credited on the game’s page.",
+    "vi": "Nhóm gồm mười một người, tất cả đều được ghi tên trên trang của game."
+   },
+   "blocks": [
+    {
+     "id": "ootb1",
+     "type": "text",
+     "heading": {
+      "en": "Play it",
+      "vi": "Chơi thử"
+     },
+     "text": {
+      "en": "[Play Out of the Box in your browser](https://ace5160.itch.io/out-of-the-box), or see [its game jam results](https://itch.io/jam/gmtk-2024/rate/2908111).",
+      "vi": "[Chơi Out of the Box ngay trên trình duyệt](https://ace5160.itch.io/out-of-the-box), hoặc xem [kết quả tại game jam](https://itch.io/jam/gmtk-2024/rate/2908111)."
+     }
+    },
+    {
+     "id": "ootb2",
+     "type": "numbers",
+     "heading": {
+      "en": "How it did",
+      "vi": "Kết quả"
+     },
+     "items": [
+      {
+       "value": "96 h",
+       "label": {
+        "en": "to make it",
+        "vi": "để hoàn thành"
+       }
+      },
+      {
+       "value": "#380",
+       "label": {
+        "en": "overall, out of 7,509 entries",
+        "vi": "chung cuộc, trên 7.509 bài dự thi"
+       }
+      },
+      {
+       "value": "#218",
+       "label": {
+        "en": "for creativity",
+        "vi": "về độ sáng tạo"
        }
       }
      ]
