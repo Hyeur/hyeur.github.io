@@ -98,6 +98,8 @@
 
   function mount(el = document) {
     if (cur) { media(cur).pause(); cur = null; } cancelAnimationFrame(raf);
+    // The showreel shows a chosen still, but plays from the start unless the visitor has moved it.
+    el.querySelectorAll('video[data-still]').forEach(v => v.addEventListener('play', () => { if (Math.abs(v.currentTime - v.dataset.still) < .15) v.currentTime = 0; }, { once: true }));
     root = el; const doc = el.ownerDocument || el;
     if (ro) ro.disconnect(); ro = new ResizeObserver(es => es.forEach(e => draw(e.target.closest('.rg,.tk'))));
     el.querySelectorAll('.rg').forEach(rg => { ro.observe(rg.querySelector('.wv')); draw(rg); });
